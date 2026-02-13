@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MP1584EN_LF_Z")(type "KiCad")(uri "${KIPRJMOD}/MP1584EN_LF_Z")(options "")(descr ""))
+  (lib (name "DO-214AC")(type "KiCad")(uri "${KIPRJMOD}/DO-214AC")(options "")(descr ""))
+  (lib (name "LTST-C190YKT")(type "KiCad")(uri "${KIPRJMOD}/LTST-C190YKT")(options "")(descr ""))
+)
